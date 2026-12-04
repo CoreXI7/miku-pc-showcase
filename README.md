@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/desk.jpg" width="380" alt="The Miku PC: a water-cooled ROG x Hatsune Miku build with a 5-inch screen in the case">
+  <img src="images/desk.jpg" width="420" alt="The Miku PC: a water-cooled ROG x Hatsune Miku build with a 5-inch screen in the case">
 </p>
 
 <h1 align="center">Miku PC: the Linux apps I built with Claude</h1>
